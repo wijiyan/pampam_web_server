@@ -5,12 +5,19 @@
 | | |
 |---|---|
 | **Aplikasi** | Pampam Control Center v1.0.1 |
-| **Pembuat** | **Agus Wijiyanto** — <wijiyan@gmail.com> |
+| **Pembuat** | **Agus Wijiyanto** — aguswijiyanto.my.id |
 | **Platform** | Windows 10 / 11 (64-bit) |
 | **Ukuran paket** | ± 323 MB (MySQL 216 MB · PHP 99 MB · Nginx 7,8 MB) |
 | **Bundled** | Nginx 1.31.8 · PHP 8.5.12 (TS, VC++ 2022 x64) · MySQL 26.10.0 Community (GPL) · Adminer |
 
 ---
+## SC
+
+<img width="570" height="410" alt="Cuplikan layar 2026-12-19 091704" src="https://github.com/user-attachments/assets/65d8758f-8def-4b5e-bd9c-1fedaf80e293" />
+
+<img width="501" height="379" alt="Cuplikan layar 2026-12-19 091714" src="https://github.com/user-attachments/assets/161c19df-0c57-4d99-b230-cc949eeaa49c" />
+
+<img width="1067" height="759" alt="Cuplikan layar 2026-12-19 091749" src="https://github.com/user-attachments/assets/7e106107-eb2d-45bb-8231-45572f1d2c2f" />
 
 ## Daftar Isi
 
