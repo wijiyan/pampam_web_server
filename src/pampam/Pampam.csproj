@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationIcon>pampam.ico</ApplicationIcon>
+    <AssemblyName>pampam</AssemblyName>
+    <Version>1.0.1</Version>
+    <FileVersion>1.0.1.0</FileVersion>
+  </PropertyGroup>
+
+  <!-- Salin otomatis hasil build publish ke folder utama WebServer -->
+  <Target Name="CopyToRootAfterPublish" AfterTargets="Publish" Condition="Exists('$(PublishDir)pampam.exe')">
+    <Copy SourceFiles="$(PublishDir)pampam.exe" DestinationFolder="$(MSBuildProjectDirectory)\..\..\" SkipUnchangedFiles="false" />
+  </Target>
+
+</Project>

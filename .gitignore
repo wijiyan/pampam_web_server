@@ -1,0 +1,65 @@
+# ============================================================================
+#  Pampam Web Server — .gitignore
+#  ---------------------------------------------------------------------------
+#  Yang di-ignore di sini adalah file RUNTIME / RAHASIA / HASIL BUILD.
+#  Semuanya dibuat ulang otomatis, jadi repo tetap jalan normal setelah
+#  di-clone orang lain:
+#    - mysql\data\   -> dibuat oleh `mysqld --initialize-insecure` (pampam.exe)
+#    - nginx\logs\   -> dibuat oleh pampam.exe (sejak v1.0.1)
+#    - nginx\temp\   -> dibuat oleh pampam.exe (sejak v1.0.1)
+#    - src\...\bin & obj -> hasil `dotnet publish` (src\build.ps1)
+# ============================================================================
+
+# ---------------------------------------------------------------------------
+# 1. DATABASE MYSQL — WAJIB di-ignore
+#    Berisi seluruh data database + KUNCI PRIVAT TLS:
+#    ca-key.pem, server-key.pem, client-key.pem, private_key.pem
+#    Ukuran ± 104 MB. Jangan pernah di-commit ke repo publik.
+# ---------------------------------------------------------------------------
+mysql/data/
+mysql/*.err
+mysql/*.log
+
+# ---------------------------------------------------------------------------
+# 2. LOG & FILE SEMENTARA NGINX
+#    Isi folder diabaikan, tapi .gitkeep dipertahankan supaya foldernya
+#    tetap ikut ter-clone (Git tidak menyimpan folder kosong).
+# ---------------------------------------------------------------------------
+nginx/logs/*
+!nginx/logs/.gitkeep
+nginx/temp/*
+!nginx/temp/.gitkeep
+
+# Log / error di mana pun
+*.log
+*.err
+
+# ---------------------------------------------------------------------------
+# 3. HASIL BUILD .NET  (dibuat ulang: src\build.ps1  atau  dotnet publish)
+# ---------------------------------------------------------------------------
+src/**/bin/
+src/**/obj/
+.vs/
+*.user
+*.suo
+*.pdb
+
+# ---------------------------------------------------------------------------
+# 4. SAMPAH OS / EDITOR
+# ---------------------------------------------------------------------------
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp
+*~
+*.tmp
+*.bak
+
+# ---------------------------------------------------------------------------
+# 5. RAHASIA
+# ---------------------------------------------------------------------------
+.env
+.env.*
+*.key
+*.pfx
+*.pem
